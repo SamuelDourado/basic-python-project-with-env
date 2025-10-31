@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "gitdata-config-loader"
+version = "0.1.0"
+description = "Simple config loader using Pydantic Settings and .env"
+authors = ["Edmilson Guimaraes <edmilson@example.com>"]
+readme = "README.md"
+packages = [{ include = "gitdata_config_loader" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pydantic = "^2.7.0"
+pydantic-settings = "^2.4.0"
+python-dotenv = "^1.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+gitdata-config = "gitdata_config_loader.main:main"
